@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Momo+Trust+Display&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Momo+Trust+Display&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Momo+Trust+Display&family=Shadows+Into+Light&display=swap');
+
+body, html {
+
+    margin: 0;
+    padding: 0;
+}
+
+#Bg-video {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    object-fit: cover;
+}
+
+nav {
+    position: fixed;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    padding: 1.5rem 0;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(6px);
+}
+
+
+.nav-link{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.2rem;
+    font-family: Arial, sans-serif;
+}
+
+.Hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 2rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+h1 {
+    font-size: 5rem;
+    margin: 0;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    font-family: "Momo Trust Display", sans-serif;
+}
+
+.cards-page {
+    display: flex;
+    /* flex-direction: column */
+    justify-content: center;
+    gap: 3rem;
+    padding: 2rem 2rem;
+    background-color: rgba(238, 227, 227, 0.5);
+}
+
+.cards-header {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    font-family: 'Momo Trust Display', sans-serif;
+}
+
+.cards-header h2 {
+    margin: 0rem 0rem 0.5rem 0rem;
+    font-size: 3rem;
+    font-family: 'Momo Trust Display', sans-serif;
+    color: #333;
+
+}
+.cards-header p {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #555;
+    font-family: Arial, sans-serif;
+}
+
+.cards-wrapper {
+    display: flex;
+    gap: 2rem;
+    padding: 1rem 1rem 1rem 1rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+.card{
+    flex: 0 0 300px;
+    height: 450px;
+    border-radius: 1rem;
+    background-size: cover;
+    position: relative;
+}
+
+.card-content {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    color: white;
+    font-family: "Momo Trust Display", sans-serif;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+
+}
+
+.card-content h2 {
+    margin: 0 0 0.5rem 0;
+    font-size: 2rem;
+}
+
+
+
+#New-font {
+    font-family: 'Bebas Neue', cursive;
+    font-size: 6rem;
+    letter-spacing: 0.1rem;
+    font-family: "Momo Trust Display", sans-serif;
+}
+
+@media (max-width: 768px) {
+    h1{
+        font-size: 2rem;
+    }
+
+    .cards-header h2 {
+        font-size: 2rem;
+    }
+
+    .cards-header p {
+        font-size: 1rem;
+    }
+}
+
